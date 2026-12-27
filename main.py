@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "Getting up now means a real breakfast, a calm shower, and absolutely no running for the bus in yesterday's shirt."
+LINE = "If I get up now, I'll have a real breakfast, a calm shower, and absolutely no running for the bus in yesterday's shirt."
 
 
 def main():
